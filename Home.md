@@ -62,17 +62,8 @@ This component is based on REST calls to JIRA-instance. It is based on the jira-
 
 In addition, information from git configuration is read in order to log on to JIRA and which JIRA projects the hook will be tied up with. The relevant issue types and statuses that accept check-in of code are contained in a property file which is packaged into the jar file.
 
-### How to customize the gitt-jira-hook to your needs?
-In order to build the project you need Maven 3 or greater and Java 8.
-Add more info later
-
 ### How to install the git-jira hook?
 The requirements for running the hook is Java 8 Runtime Environment (JRE).
-
-#### Change properties files according to your JIRA project settings
-##### issuelinks.properties
-
-##### issuetypes.properties
 
 ### Installation scripts
 
