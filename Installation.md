@@ -2,7 +2,7 @@
 
 The requirements for running the hook is Java 8 Runtime Environment (JRE).
 
-## Installation scripts
+## Installation files
 install.sh<br>
 pre-commit<br>
 commit-msg<br>
