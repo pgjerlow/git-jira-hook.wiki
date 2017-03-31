@@ -10,12 +10,22 @@ uninstall.sh<br>
 
 ## Changes in global and local git configuration
 ### Global git config
-
+```
 [githook "jira"]
 	username = <username used by JIRA>
 	password = <password used by JIRA> <- This one is Base64 encoded.
         address = <the address to the JIRA instance> e.g https://jira.yourcompany.com
-	
+```
+
+### Local git config
+```
+[githook]
+	language = en
+[githook "jira"]
+	projectkey = PR
+	projectkey = EXAMPLE
+	projectkey = ANGRYMEN
+```	
 ## Standard location for the git-jira hook after installation
 
 ## Upgrading to a newer version
