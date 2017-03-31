@@ -61,14 +61,3 @@ Example: NONE pruned git tree
 This component is based on REST calls to JIRA-instance. It is based on the jira-rest-java-client (JRJC) library version 3.0 which is an open source library under Apache Licence 2.0 (http://www.apache.org/licences/LICENCE-2.0) licensing. Project homepage is https://ecosystem.atlassian.net/wiki/display/JRJC and the source code can be downloaded via https://bitbucket.org/atlassian/jira-rest-java-client.
 
 In addition, information from git configuration is read in order to log on to JIRA and which JIRA projects the hook will be tied up with. The relevant issue types and statuses that accept check-in of code are contained in a property file which is packaged into the jar file.
-
-### How to install the git-jira hook?
-The requirements for running the hook is Java 8 Runtime Environment (JRE).
-
-### Installation scripts
-
-#### Using Nexus repository manager vs local directory
-
-### Changes in global and local git configuration
-
-### 
