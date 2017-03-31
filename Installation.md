@@ -24,7 +24,7 @@ uninstall.sh<br>
 [githook "jira"]
 	projectkey = PR
 	projectkey = EXAMPLE
-	projectkey = ANGRYMEN
+	projectkey = ERROR
 ```	
 ## Standard location for the git-jira hook after installation
 
