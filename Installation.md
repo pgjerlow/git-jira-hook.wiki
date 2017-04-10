@@ -74,4 +74,9 @@ For each project that uses the git-jira hook the standard location is shown belo
   |  |- unistall.sh
 
 ```
+## Other configurations
+### .gitignore
+After preparing the installation files for a given git repository, you have to add the following to the _.gitignore_ file.<br>
+- `debug.log`
 
+This file will be created by default when the git-jira hook is executed
