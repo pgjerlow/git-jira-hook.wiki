@@ -75,7 +75,3 @@ For each project that uses the git-jira hook the standard location is shown belo
 
 ```
 
-## Upgrading to a newer version
-
-### Using Nexus repository manager vs local directory
-
