@@ -11,10 +11,11 @@ This component will overcome this challenge and create greater confidence that e
 
 #### Conceptually
 Conceptually this component works as follows:<br>
-Is there a JIRA issue number present in the git commit message and does it belongs to the right project?<br>
-Is there an actual JIRA issue which complies with the given JIRA issue number?<br>
-Is the developer set as 'Assignee' on the JIRA issue?<br>
-Has the JIRA issue a status that accepts code to be checked in?<br>
+- Is there a JIRA issue number present in the git commit message and does it belongs to the right project?<br>
+- Is there an actual JIRA issue which complies with the given JIRA issue number?<br>
+- Is the developer set as 'Assignee' on the JIRA issue?<br>
+- Has the JIRA issue a status that accepts code to be checked in?<br>
+
 If these rules are satisfied, the code is committed to git repository.<br>
 In addition, this component manipulates the commit message to increase traceability based on convention below.<br>
 
