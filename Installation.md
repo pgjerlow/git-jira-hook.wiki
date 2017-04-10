@@ -94,6 +94,6 @@ For each project that uses the git-jira hook the standard location is shown belo
   |  |  |  |- commit-msg
   |  |  |  |- pre-commit
   |  |- install.sh
-  |  |- unistall.sh
+  |  |- uninstall.sh
 ```
 The file structure below `installation` directory are used when installing the git-jira hook. The files under the `.git` directory are used when executing git commands.
