@@ -38,6 +38,24 @@ This script executes the git-jira hook application when a developer commits code
 ### uninstall.sh
 This bash script is used for uninstalling the git-jira hook and remove the git configuration settings.
 
+## Other configurations
+### .gitignore
+After preparing the installation files for a given git repository, you have to add the following to the _.gitignore_ file.<br>
+- `debug.log`
+
+This file will be created by default when the git-jira hook is executed
+
+## Preparing the git repository
+For a given git repository which will be using the git-jira hook the following changes have to be done in order to make use of the hook.
+
+1. Create a directory which the installation files will be added, e.g `installation`.
+2. Copy the files `install.sh` and `uninstall.sh` to the directory.
+3. Create a sub-directory which will contain the actual git hook files, e.g `git/hooks`
+4. Copy the files `commit-msg` and `pre-commit` to the sub-directory.
+5. Commit and push the changes to the git repository.
+
+Make sure that the directory names matches the properties in the installation files
+
 ## Changes in global and local git configuration
 ### Global git config
 These settings are set globally and is used for all git projects that are using the git-jira hook
@@ -49,7 +67,7 @@ These settings are set globally and is used for all git projects that are using 
 ```
 
 ### Local git config
-These settings are set for each git project that's using the git-jira hook
+These settings are set for each git project that's using the git-jira hook. The git-jira hook supports multiple JIRA projects which are configured by the `projectkey` property below.
 ```
 [githook]
 	language = en <- language code
@@ -57,7 +75,7 @@ These settings are set for each git project that's using the git-jira hook
 	projectkey = <JIRA project name>, e.g EXAMPLE
 	projectkey = <JIRA project name>
 	...
-```	
+```
 ## Standard location for the git-jira hook after installation
 For each project that uses the git-jira hook the standard location is shown below. 
 
@@ -69,14 +87,13 @@ For each project that uses the git-jira hook the standard location is shown belo
   |  |  |- commit-msg
   |  |  |--- util
   |  |  |  |- githook.jar
+  |
   |--- installation
+  |  |---git
+  |  |  |--- hooks
+  |  |  |  |- commit-msg
+  |  |  |  |- pre-commit
   |  |- install.sh
   |  |- unistall.sh
-
 ```
-## Other configurations
-### .gitignore
-After preparing the installation files for a given git repository, you have to add the following to the _.gitignore_ file.<br>
-- `debug.log`
-
-This file will be created by default when the git-jira hook is executed
+The file structure below `installation` directory are used when installing the git-jira hook. The files under the `.git` directory are used when executing git commands.
